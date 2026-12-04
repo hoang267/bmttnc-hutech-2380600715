@@ -1,0 +1,9 @@
+$kind: http-request
+url: "{{base_url}}/caesar/encrypt"
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: '{"plain_text":"HUTECH","key":"3"}'
+order: 1000
