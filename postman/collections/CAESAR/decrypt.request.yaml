@@ -1,0 +1,13 @@
+$kind: http-request
+url: "{{base_url}}/caesar/decrypt"
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \    \"cipher_text\":\"KXWHFK\",\r
+
+    \    \"key\": \"3\"\r
+
+    }"
+order: 2000

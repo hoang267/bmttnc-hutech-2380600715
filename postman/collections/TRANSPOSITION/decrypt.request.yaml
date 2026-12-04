@@ -1,0 +1,15 @@
+$kind: http-request
+url: "{{base_url}}/transposition/decrypt"
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: "{\r
+
+    \    \"cipher_text\": \"HEUCTH\",\r
+
+    \    \"key\": \"3\"\r
+
+    }"
+order: 2000
