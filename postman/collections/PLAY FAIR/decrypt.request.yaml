@@ -1,0 +1,15 @@
+$kind: http-request
+url: "{{base_url}}/playfair/decrypt"
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: "{\r
+
+    \    \"cipher_text\": \"FHOANBBOOYHRYQ\",\r
+
+    \    \"key\": \"MONARCHY\"\r
+
+    }"
+order: 3000

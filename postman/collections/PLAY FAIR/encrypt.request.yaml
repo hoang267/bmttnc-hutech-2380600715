@@ -1,0 +1,15 @@
+$kind: http-request
+url: "{{base_url}}/playfair/encrypt"
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: "{\r
+
+    \    \"plain_text\": \"HOMNAYHANHDONG\",\r
+
+    \    \"key\": \"MONARCHY\"\r
+
+    }"
+order: 2000
