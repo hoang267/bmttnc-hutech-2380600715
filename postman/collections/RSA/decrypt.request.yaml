@@ -1,0 +1,15 @@
+$kind: http-request
+url: "{{base_url}}/rsa/decrypt"
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: "{\r
+
+    \    \"ciphertext\": \"7281bf06a124bf812d5666c42a8c740414092b378f7b721e925fee405c90a594a9a0d4456879c3d26efc57b84783f8a08ff0bd8ca62d5b63191c64eac41d193e69c3d1608b8c0f62ba0ebaed783ed16b88414f3a57bc298012889915ad97095cb1de656fd244af22afc3bc66f5f589c421589601a0c1bb830e1397dff46fa7f2\",\r
+
+    \    \"key_type\": \"private\"\r
+
+    }"
+order: 3000
