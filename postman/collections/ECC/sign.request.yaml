@@ -1,0 +1,13 @@
+$kind: http-request
+url: "{{base_url}}/ecc/sign"
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: "{\r
+
+    \    \"message\": \"HUTECH University\"\r
+
+    }"
+order: 2000
