@@ -1,0 +1,15 @@
+$kind: http-request
+url: "{{base_url}}/ecc/verify"
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: "{\r
+
+    \    \"message\": \"HUTECH University\",\r
+
+    \    \"signature\": \"3a927a8a565ee57005ba3af334b8a3aecfbaf082f7131b10eb27a0337feb8cd5c6cbd6ba727a96bade25e788c14c8315\"\r
+
+    }"
+order: 3000

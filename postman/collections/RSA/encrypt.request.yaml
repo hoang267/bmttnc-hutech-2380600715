@@ -1,0 +1,15 @@
+$kind: http-request
+url: "{{base_url}}/rsa/encrypt"
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: "{\r
+
+    \    \"message\":\"Le Dinh Hoang\",\r
+
+    \    \"key_type\":\"public\"\r
+
+    }"
+order: 2000
